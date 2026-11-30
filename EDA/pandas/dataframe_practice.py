@@ -29,5 +29,5 @@ print(result.sample())
 print(result.dtypes)
 
 a = [1,2,3,4]
-b = ([6,7,8,9]
-c = a._append({"A":a,"B":b},reset_index(drop = True))
+b = ([6,7,8,9])
+c = a.append({"A":a,"B":b},reset_index(drop = True))

@@ -1,8 +1,12 @@
 create database company_new;
 use company_new;
-create table employees(id int primary key,
-						f_name varchar(50),
-                        l_name varchar(50),
-                        age int,
-                        proff varchar(50),
-                        country varchar(50));
+select * from employee;
+select location,count(*) from employee group by location;
+select job,count(*) from employee group by job;
+select location,avg(age) from employee group by location;
+select job,count(*),avg(age) from employee group by job;
+select distinct location from employee;
+select first_name,last_name from employee where location = "india"
+union
+select first_name,last_name from employee where location = "uk";
+select location,count(*) from employee group by location having count(*) > 100;

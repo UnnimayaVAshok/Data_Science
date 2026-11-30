@@ -4,7 +4,7 @@ one hot encoding only after x,y separation
 from sklearn.compose import make_column_transformer
 from sklearn.preprocessing import OneHotEncoder
 
-col_data = make_column_transformer((OneHotEncoder(handle_unknown="ignore),["State"]),remainder="passthrough")
+col_data = make_column_transformer((OneHotEncoder(handle_unknown="ignore"),["State"]),remainder="passthrough")
 # handle unknown is used to ignore data which is not trained or not present in State column
 # remainder is used to remain the other column itself
 
