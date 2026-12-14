@@ -52,7 +52,7 @@ gym
 boxing
 
 
-
+graph api used to fetcha data from facebook
 
 
 """
